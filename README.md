@@ -14,4 +14,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nayan-2006-opensource/Leetcode_-solutions/tree/master/0001-two-sum) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Nayan-2006-opensource/Leetcode_-solutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
